@@ -1,0 +1,1 @@
+# StudiulindividualPlanificareaaplicatiilor-desktop
