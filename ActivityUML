@@ -1,0 +1,29 @@
+
+@startuml
+
+start
+
+:Clientul intra in cosul de cumparaturi;
+
+if (Exista produse in cos?) then (Da)
+    :Verifica produsele;
+    :Apasa pe "Finalizeaza comanda";
+    :Introduce datele de livrare;
+
+    if (Datele sunt corecte?) then (Da)
+        :Verifica suma totala;
+        :Confirma comanda;
+        :Comanda este salvata;
+        :Afisare mesaj de confirmare;
+    else (Nu)
+        :Corecteaza datele;
+        :Introduce din nou datele;
+    endif
+
+else (Nu)
+    :Afisare mesaj "Cosul este gol";
+endif
+
+stop
+
+@enduml
